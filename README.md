@@ -46,18 +46,18 @@
 <!-- LANGUAGE_STATS_START -->
 | Language | Percentage |
 |----------|------------|
-| Python | █████████████████ 35.08% |
-| C# | ███████ 14.76% |
-| TypeScript | ███████ 14.5% |
-| Rust | ████ 9.12% |
-| JavaScript | ███ 7.77% |
-| CSS | ██ 4.61% |
-| PHP | █ 3.84% |
-| HTML | █ 2.22% |
-| Go |  1.75% |
-| Java |  1.67% |
+| Python | ████████████████ 33.28% |
+| TypeScript | ███████ 15.64% |
+| C# | ███████ 14.0% |
+| Rust | █████ 11.63% |
+| JavaScript | ███ 7.53% |
+| CSS | ██ 4.38% |
+| PHP | █ 3.65% |
+| HTML | █ 2.11% |
+| Go |  1.66% |
+| Java |  1.58% |
 
-<sub>Last updated: 2026-11-01 04:22 UTC</sub>
+<sub>Last updated: 2026-12-01 14:14 UTC</sub>
 <!-- LANGUAGE_STATS_END -->
 
 <!--
